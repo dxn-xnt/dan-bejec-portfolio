@@ -63,14 +63,16 @@ function App() {
               </p>
 
               <p className="flex items-center gap-2 text-sm md:text-base font-medium text-foreground mt-2">
-                <span>Graphic Designer</span>
-                <span className="text-muted-foreground">\</span>
-                <span>Programmer</span>
+                <span>Software Developer</span>
+                <span className="text-muted-foreground">/</span>
+                <span>Aspiring Quality Assurance Analyst</span>
               </p>
 
               <div className="mt-4 flex flex-wrap gap-2 justify-center sm:justify-start">
                 <a
-                  href="#"
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=danbejec4@gmail.com&su=Portfolio%20Inquiry"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className={cn(buttonVariants({ variant: 'default', size: 'sm' }))}
                 >
                   <Mail className="size-4" />
