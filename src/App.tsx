@@ -107,9 +107,12 @@ function App() {
                   Beyond Coding
                 </CardTitle>
               </CardHeader>
-              <CardContent className="text-left text-xs md:text-sm leading-relaxed">
+              <CardContent className="text-left text-xs md:text-sm flex flex-col gap-2.5 leading-relaxed">
                 <p>
-                  I also play online RPG games like Genshin Impact and Wuthering Waves, and Valorant. Aside from gaming, I also been fond of editing videos from my gallery and sidequests i&apos;ve been through.
+                  When I&apos;m not writing code, I unwind by playing online competitive matches in Valoran with fast-paced gameplay keeping my creativity and focus sharp.
+                </p>
+                <p>
+                  Aside from gaming, I&apos;m also a big fan of video editing—turning raw clips from my gallery and everyday sidequests into short edits and stories worth rewatching. Experimenting with pacing, transitions, and music is another creative outlet I really enjoy.
                 </p>
               </CardContent>
             </Card>
@@ -134,7 +137,7 @@ function App() {
                         Cebu Technological University - Main Campus
                       </h3>
                       <Badge variant="default" className="text-[10px] shadow-none">
-                        2025
+                        2026
                       </Badge>
                     </div>
                     <p className="text-xs text-muted-foreground">
@@ -152,7 +155,7 @@ function App() {
                         Dalaguete National High School
                       </h3>
                       <Badge variant="secondary" className="text-[10px] shadow-none">
-                        2025
+                        2023
                       </Badge>
                     </div>
                     <p className="text-xs text-muted-foreground">
@@ -170,7 +173,7 @@ function App() {
                         Eager Minds School of Dalaguete
                       </h3>
                       <Badge variant="secondary" className="text-[10px] shadow-none">
-                        2025
+                        2017
                       </Badge>
                     </div>
                     <p className="text-xs text-muted-foreground">
@@ -188,7 +191,7 @@ function App() {
                         Sacsac Elementary School
                       </h3>
                       <Badge variant="secondary" className="text-[10px] shadow-none">
-                        2025
+                        2014
                       </Badge>
                     </div>
                     <p className="text-xs text-muted-foreground">
@@ -204,98 +207,11 @@ function App() {
           <Card className="col-span-1 md:col-span-4">
             <CardHeader>
               <CardTitle className="flex items-center gap-2 font-head text-base md:text-lg font-bold">
-                <FlaskConical className="size-4 md:size-5 shrink-0" />
-                Tech Stack
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="text-left">
-              <div className="flex flex-col gap-4">
-                <div className="flex flex-col gap-2">
-                  <p className="text-sm font-head font-semibold">Frontend</p>
-                  <div className="flex flex-row gap-2 flex-wrap">
-                    <Badge variant="outline" className="shadow-none">JavaScript</Badge>
-                    <Badge variant="outline" className="shadow-none">React</Badge>
-                    <Badge variant="outline" className="shadow-none">Tailwind CSS</Badge>
-                    <Badge variant="outline" className="shadow-none">TypeScript</Badge>
-                  </div>
-                </div>
-
-                <div className="flex flex-col gap-2">
-                  <p className="text-sm font-head font-semibold">Backend</p>
-                  <div className="flex flex-row gap-2 flex-wrap">
-                    <Badge variant="outline" className="shadow-none">Python</Badge>
-                    <Badge variant="outline" className="shadow-none">PHP</Badge>
-                    <Badge variant="outline" className="shadow-none">Laravel</Badge>
-                    <Badge variant="outline" className="shadow-none">PostgreSQL</Badge>
-                  </div>
-                </div>
-
-                <div className="flex flex-col gap-2">
-                  <p className="text-sm font-head font-semibold">DevOps &amp; Cloud</p>
-                  <div className="flex flex-row gap-2 flex-wrap">
-                    <Badge variant="outline" className="shadow-none">GitHub Actions</Badge>
-                    <Badge variant="outline" className="shadow-none">Firebase Studio</Badge>
-                  </div>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-
-          <Card className="col-span-1 md:col-span-2">
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2 font-head text-base md:text-lg font-bold">
-                <FolderGit2 className="size-4 md:size-5 shrink-0" />
-                Recent Certifications
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="flex flex-col gap-3">
-              <a
-                href="https://coursera.org/share/162f2589201f671e35029ebc2e92c434"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block w-full"
-              >
-                <Card
-                  size="sm"
-                  className="bg-accent shadow-none transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-md"
-                >
-                  <CardContent className="text-left flex flex-col gap-1">
-                    <p className="text-sm font-semibold text-foreground">
-                      Create a High-Performing Team
-                    </p>
-                    <p className="text-xs text-muted-foreground">Google</p>
-                  </CardContent>
-                </Card>
-              </a>
-              <a
-                href="https://www.credly.com/badges/5283c9af-e31f-402b-b4fa-20d6ae581332"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block w-full"
-              >
-                <Card
-                  size="sm"
-                  className="bg-accent shadow-none transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-md"
-                >
-                  <CardContent className="text-left flex flex-col gap-1">
-                    <p className="text-sm font-semibold text-foreground">
-                      Introduction to Cybersecurity
-                    </p>
-                    <p className="text-xs text-muted-foreground">Cisco</p>
-                  </CardContent>
-                </Card>
-              </a>
-            </CardContent>
-          </Card>
-
-          <Card className="col-span-1 md:col-span-6">
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2 font-head text-base md:text-lg font-bold">
                 <FolderGit2 className="size-4 md:size-5 shrink-0" />
                 Recent Projects
               </CardTitle>
             </CardHeader>
-            <CardContent className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <CardContent className="grid grid-cols-1 sm:grid-cols-1 gap-3">
               <a
                 href="https://frontend-laravel.onrender.com"
                 target="_blank"
@@ -345,7 +261,7 @@ function App() {
                 </Card>
               </a>
 
-              <a href="#" className="block w-full">
+              {/* <a href="#" className="block w-full">
                 <Card
                   size="sm"
                   className="h-full shadow-none transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-md"
@@ -383,7 +299,132 @@ function App() {
                     </div>
                   </CardContent>
                 </Card>
+              </a> */}
+            </CardContent>
+          </Card>
+
+          <Card className="col-span-1 md:col-span-2">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 font-head text-base md:text-lg font-bold">
+                <FolderGit2 className="size-4 md:size-5 shrink-0" />
+                Recent Certifications
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="flex flex-col gap-3">
+              <a
+                href="https://coursera.org/share/162f2589201f671e35029ebc2e92c434"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full"
+              >
+                <Card
+                  size="sm"
+                  className="bg-accent shadow-none transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-md"
+                >
+                  <CardContent className="text-left flex flex-col gap-1">
+                    <p className="text-sm font-semibold text-foreground">
+                      Create a High-Performing Team
+                    </p>
+                    <p className="text-xs text-muted-foreground">Google</p>
+                  </CardContent>
+                </Card>
               </a>
+              <a
+                href="https://www.credly.com/badges/5283c9af-e31f-402b-b4fa-20d6ae581332"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full"
+              >
+                <Card
+                  size="sm"
+                  className="bg-accent shadow-none transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-md"
+                >
+                  <CardContent className="text-left flex flex-col gap-1">
+                    <p className="text-sm font-semibold text-foreground">
+                      Introduction to Cybersecurity
+                    </p>
+                    <p className="text-xs text-muted-foreground">Cisco</p>
+                  </CardContent>
+                </Card>
+              </a>
+              <a
+                href="https://coursera.org/share/a4a1b3e33448e454dfb8982d8604d67b"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full"
+              >
+                <Card
+                  size="sm"
+                  className="bg-accent shadow-none transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-md"
+                >
+                  <CardContent className="text-left flex flex-col gap-1">
+                    <p className="text-sm font-semibold text-foreground">
+                      Start the UX Design Process: Empathize, Define, and Ideate
+                    </p>
+                    <p className="text-xs text-muted-foreground">Google</p>
+                  </CardContent>
+                </Card>
+              </a>
+              <a
+                href="https://coursera.org/share/e8515c072f9eee51539b8761fde6f020"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="block w-full"
+              >
+                <Card
+                  size="sm"
+                  className="bg-accent shadow-none transition-all duration-200 hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-md"
+                >
+                  <CardContent className="text-left flex flex-col gap-1">
+                    <p className="text-sm font-semibold text-foreground">
+                      Foundations of User Experience (UX) Design
+                    </p>
+                    <p className="text-xs text-muted-foreground">Google</p>
+                  </CardContent>
+                </Card>
+              </a>
+            </CardContent>
+          </Card>
+
+
+
+          <Card className="col-span-1 md:col-span-6">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 font-head text-base md:text-lg font-bold">
+                <FlaskConical className="size-4 md:size-5 shrink-0" />
+                Tech Stack
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="text-left">
+              <div className="flex flex-col gap-4">
+                <div className="flex flex-col gap-2">
+                  <p className="text-sm font-head font-semibold">Frontend</p>
+                  <div className="flex flex-row gap-2 flex-wrap">
+                    <Badge variant="outline" className="shadow-none">JavaScript</Badge>
+                    <Badge variant="outline" className="shadow-none">React</Badge>
+                    <Badge variant="outline" className="shadow-none">Tailwind CSS</Badge>
+                    <Badge variant="outline" className="shadow-none">TypeScript</Badge>
+                  </div>
+                </div>
+
+                <div className="flex flex-col gap-2">
+                  <p className="text-sm font-head font-semibold">Backend</p>
+                  <div className="flex flex-row gap-2 flex-wrap">
+                    <Badge variant="outline" className="shadow-none">Python</Badge>
+                    <Badge variant="outline" className="shadow-none">PHP</Badge>
+                    <Badge variant="outline" className="shadow-none">Laravel</Badge>
+                    <Badge variant="outline" className="shadow-none">PostgreSQL</Badge>
+                  </div>
+                </div>
+
+                <div className="flex flex-col gap-2">
+                  <p className="text-sm font-head font-semibold">DevOps &amp; Cloud</p>
+                  <div className="flex flex-row gap-2 flex-wrap">
+                    <Badge variant="outline" className="shadow-none">GitHub Actions</Badge>
+                    <Badge variant="outline" className="shadow-none">Firebase Studio</Badge>
+                  </div>
+                </div>
+              </div>
             </CardContent>
           </Card>
         </section>
